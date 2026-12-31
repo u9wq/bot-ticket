@@ -25,7 +25,7 @@ npm start
 
 4. Sur ton serveur, tape `+setup`.
 
-Node.js 18.17 ou plus récent. `npm run check` vérifie le projet hors ligne,
+Node.js 20 ou plus récent. `npm run check` vérifie le projet hors ligne,
 sans token (voir plus bas).
 
 ## Mise en route en 2 minutes
